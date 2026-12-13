@@ -1,4 +1,4 @@
-/* Central Valley Helicopters — draft site styles
+/* Central Valley Helicopters — site styles
    Brand colors and type match the 2026 brochure (navy, red, Oswald, Barlow). */
 
 :root {
@@ -16,7 +16,6 @@
   --paper: #F7F8FB;
   --max: 1120px;
   --header-h: 5.25rem;
-  --draft-h: 2rem;
   --shadow: 0 8px 24px rgba(11, 31, 63, 0.12);
   --radius: 4px;
 }
@@ -106,32 +105,13 @@ strong { font-weight: 600; }
 }
 .skip:focus { top: 0.5rem; }
 
-/* Draft review banner */
-.draft-banner {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  height: var(--draft-h);
-  background: #8E0F25;
-  color: #fff;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 0 0.75rem;
-}
-
 /* Header */
 .site-header {
   background: var(--navy);
   color: var(--white);
   border-bottom: 4px solid var(--red);
   position: sticky;
-  top: var(--draft-h);
+  top: 0;
   z-index: 40;
 }
 .header-inner {
